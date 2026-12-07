@@ -4,6 +4,13 @@
 // This is the only stylesheet. It is deliberately small: browser defaults,
 // set in one readable column.
 
+// Stop phones enlarging ordinary text on their own: they do not enlarge
+// MathJax's output with it, which leaves the maths looking too small.
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   max-width: 40rem;
   margin: 0 auto;
@@ -96,6 +103,14 @@ a.footnote::after {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+// Equations in footnotes are shown at full size and colour, not as fine print.
+.footnotes .MathJax_Display,
+.footnotes .MJXc-display {
+  font-size: 1.1765em; // undoes the 0.85em of .footnotes
+  color: #222;
+}
+
 
 /* Posts */
 

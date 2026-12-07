@@ -63,7 +63,7 @@ Before I can jump into Vitali sets, I’ll first explain the very basics of meas
 
 4. This measure also satisfies one other nice property. The key one for our purposes is that if we take two sets $$A$$ and $$B$$ with empty intersection[^8], then $$\mu(A\cup B) = \mu(A) + \mu(B)$$.
 
-   In fact, [this applies for countable unions of sets](https://mathworld.wolfram.com/CountableAdditivity.html), so that if we have countably many sets: $$A$$, $$B$$, $$C$$, …, where no element appears in any two sets, then $$\mu(A\cup B\cup C\cup\cdots) = \mu(A) + \mu(B) + \mu(C) + \cdots$$
+   In fact, [this applies for countable unions of sets](https://mathworld.wolfram.com/CountableAdditivity.html), so that if we have countably many sets: $$A$$, $$B$$, $$C$$, …, where no element appears in any two sets, then $$\mu(A\cup B\cup C\cup\cdots) =$$ $$\mu(A) + \mu(B) + \mu(C) + \cdots$$
 
 This seems fine, right? Wrong! This is where the Vitali sets come in.
 
