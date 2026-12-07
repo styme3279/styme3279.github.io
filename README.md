@@ -13,6 +13,7 @@ MathJax for rendering maths.
 | The Now page                      | `_pages/now.md`                                                |
 | The navigation bar links          | `nav:` in `_config.yml`                                        |
 | A post                            | `_posts/YYYY-MM-DD-title.md` (new files appear on `/posts/`)   |
+| The list of Substack posts        | `_data/substack.yml` (one entry per post, also on `/posts/`)   |
 | A gallery                         | `_galleries/name.md`, with its photos in a folder in `images/` |
 | How anything looks                | `assets/main.scss` (the only stylesheet)                       |
 | Page skeletons                    | `_layouts/` and `_includes/`                                   |
