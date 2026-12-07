@@ -1,0 +1,7 @@
+<p class="entry">
+  <a href="{{ include.url }}">{{ include.title | escape }}</a>
+  <span class="muted">{{ include.date | date: "%b %-d, %Y" }}{% if include.note %} · {{ include.note }}{% endif %}</span>
+  {%- if include.blurb %}<br>
+  {{ include.blurb | escape }}
+  {%- endif %}
+</p>
