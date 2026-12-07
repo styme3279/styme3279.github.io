@@ -99,6 +99,25 @@ a.footnote::after {
 
 /* Posts */
 
+// One entry in the list on the Posts page.
+.entry {
+  margin: 1.75rem 0;
+}
+
+.entry a {
+  font-weight: bold;
+}
+
+.entry .muted {
+  white-space: nowrap;
+}
+
+@media (max-width: 30rem) {
+  .entry {
+    margin: 2.25rem 0;
+  }
+}
+
 .subtitle {
   margin-top: -0.75rem;
   font-size: 1.15rem;
