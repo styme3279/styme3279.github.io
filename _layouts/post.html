@@ -2,15 +2,13 @@
 layout: default
 ---
 
-<article class="card">
+<article>
   {%- if page.title and page.title != "" %}
-  <h1 class="page-title">{{ page.title | escape }}</h1>
+  <h1>{{ page.title | escape }}</h1>
   {%- endif %}
   {%- if page.date %}
-  <p class="page-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></p>
+  <p class="muted"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></p>
   {%- endif %}
 
-  <div class="prose">
-    {{ content }}
-  </div>
+  {{ content }}
 </article>

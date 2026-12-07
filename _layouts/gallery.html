@@ -2,34 +2,15 @@
 layout: default
 ---
 
-<article class="card wide">
-  <h1 class="page-title">{{ page.title | escape }}</h1>
+<h1>{{ page.title | escape }}</h1>
 
-  <div class="prose">
-    {{ content }}
-  </div>
+{{ content }}
 
-  {%- assign images = site.static_files | where_exp: "file", "file.path contains page.gallery_path" %}
-  <div class="photo-grid">
-    <div class="grid-sizer"></div>
-    <div class="gutter-sizer"></div>
-    {%- for image in images %}
-    <figure class="photo-item">
-      <img src="{{ image.path | relative_url }}" alt="{{ image.name | escape }}" loading="lazy" decoding="async">
-    </figure>
-    {%- else %}
-    <p>No images found in {{ page.gallery_path }}.</p>
-    {%- endfor %}
-  </div>
-</article>
-
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-button close" id="lightbox-close" aria-label="Close">&times;</button>
-  <button class="lightbox-button prev" id="lightbox-prev" aria-label="Previous photo">&#8249;</button>
-  <img id="lightbox-img" src="" alt="">
-  <button class="lightbox-button next" id="lightbox-next" aria-label="Next photo">&#8250;</button>
+{%- assign images = site.static_files | where_exp: "file", "file.path contains page.gallery_path" %}
+<div class="photos">
+  {%- for image in images %}
+  <a href="{{ image.path | relative_url }}"><img src="{{ image.path | relative_url }}" alt="{{ image.name | escape }}" loading="lazy"></a>
+  {%- else %}
+  <p>No images found in {{ page.gallery_path }}.</p>
+  {%- endfor %}
 </div>
-
-<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js" defer></script>
-<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js" defer></script>
-<script src="{{ '/assets/gallery.js' | relative_url }}" defer></script>

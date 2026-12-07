@@ -4,12 +4,10 @@ title: Posts
 permalink: /posts/
 ---
 
-<ul class="post-list">
-  {%- for post in site.posts %}
-  <li>
-    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-    <p>{{ post.excerpt_text | default: post.excerpt | strip_html | truncatewords: 30 }}</p>
-  </li>
-  {%- endfor %}
-</ul>
+{%- for post in site.posts %}
+<p>
+  <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+  <span class="muted">{{ post.date | date: "%b %-d, %Y" }}</span><br>
+  {{ post.excerpt_text | default: post.excerpt | strip_html | truncatewords: 30 }}
+</p>
+{%- endfor %}

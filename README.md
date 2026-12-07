@@ -2,6 +2,9 @@
 
 My personal site, built by GitHub Pages with Jekyll. Pushing to `main` publishes it.
 
+The site is plain on purpose: one small stylesheet and no JavaScript, apart from
+MathJax for rendering maths.
+
 ## Where things live
 
 | To change...                      | Edit...                                                        |
@@ -38,13 +41,13 @@ Maths is written between `$$ ... $$` and rendered by MathJax.
 
 ## Galleries
 
-A gallery page shows every image in its `gallery_path` folder:
+A gallery page shows every image in its `gallery_path` folder as a grid of
+thumbnails, each linking to the full-size photo:
 
 ```yaml
 ---
 layout: gallery
 title: Lake District Gallery
 gallery_path: /images/Climbing_photos
-preview_image: /images/Climbing_photos/IMG_3633   # thumbnail on /galleries/
 ---
 ```
