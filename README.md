@@ -13,7 +13,7 @@ MathJax for rendering maths.
 | The Now page                      | `_pages/now.md`                                                |
 | The navigation bar links          | `nav:` in `_config.yml`                                        |
 | A post                            | `_posts/YYYY-MM-DD-title.md` (new files appear on `/posts/`)   |
-| The list of Substack posts        | `_data/substack.yml` (one entry per post, also on `/posts/`)   |
+| Substack-only posts (links out)   | `_data/substack_only.yml` (listed at the bottom of `/posts/`)  |
 | A gallery                         | `_galleries/name.md`, with its photos in a folder in `images/` |
 | How anything looks                | `assets/main.scss` (the only stylesheet)                       |
 | Page skeletons                    | `_layouts/` and `_includes/`                                   |
@@ -32,13 +32,15 @@ Front matter for a post:
 ---
 layout: post
 title: "My title"
-categories: maths        # becomes part of the URL: /maths/2024/08/28/title.html
+subtitle: "One line shown under the title and in the list of posts."
 date: 2024-08-28 22:09:00 +0100
-excerpt_text: "One sentence shown in the list of posts."
+substack_url: https://enrichedjamsham.substack.com/p/...   # optional: adds a link to the original
 ---
 ```
 
-Maths is written between `$$ ... $$` and rendered by MathJax.
+Maths is written between `$$ ... $$` and rendered by MathJax: inside a sentence it
+is inline, in a paragraph of its own it is displayed. Images for a post go in
+`images/posts/<post-name>/`.
 
 ## Galleries
 

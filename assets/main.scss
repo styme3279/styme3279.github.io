@@ -97,6 +97,30 @@ a.footnote::after {
   overflow-y: hidden;
 }
 
+/* Posts */
+
+.subtitle {
+  margin-top: -0.75rem;
+  font-size: 1.15rem;
+  color: #555;
+}
+
+figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.85em;
+  color: #666;
+}
+
+// Poems: keep the line breaks, but not the monospace font.
+.verse {
+  font: inherit;
+  white-space: pre-wrap;
+}
+
 /* Header and footer */
 
 .site-header {
