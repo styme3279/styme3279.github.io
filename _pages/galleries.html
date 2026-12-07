@@ -1,0 +1,25 @@
+---
+layout: page
+title: Galleries
+permalink: /galleries/
+wide: true
+---
+
+<div class="gallery-index">
+  {%- for gallery in site.galleries %}
+  {%- comment %} Use the gallery's preview_image if it matches a file, otherwise its first image. {%- endcomment %}
+  {%- assign preview = nil %}
+  {%- if gallery.preview_image %}
+  {%- assign preview = site.static_files | where_exp: "file", "file.path contains gallery.preview_image" | first %}
+  {%- endif %}
+  {%- unless preview %}
+  {%- assign preview = site.static_files | where_exp: "file", "file.path contains gallery.gallery_path" | first %}
+  {%- endunless %}
+  <a class="gallery-tile" href="{{ gallery.url | relative_url }}">
+    {%- if preview %}
+    <img src="{{ preview.path | relative_url }}" alt="" loading="lazy">
+    {%- endif %}
+    <span>{{ gallery.title | escape }}</span>
+  </a>
+  {%- endfor %}
+</div>
