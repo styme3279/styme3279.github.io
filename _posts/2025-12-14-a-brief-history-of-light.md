@@ -90,9 +90,9 @@ However, we can still get a very similar rule. If we draw a similar region of sp
 
 So in the image above, where the purple lines represent the flow of the electric field, the region on the left encloses no charge, and so there is the same amount of charge entering the region as there is charge exiting the region. However, on the right, since we are enclosing the positive charge, there is more charge leaving the region than there is entering the region.
 
-And if there were a third region enclosing both balls, there would be -1+1=0 total charge within the region, and again, there would then be the same amount of charge entering as exiting the region[^8]. So the total charge amount of charge exiting a region is *proportional* to the total amount of charge *in* the region[^9].
+And if there were a third region enclosing both balls, there would be $$-1+1=0$$ total charge within the region, and again, there would then be the same amount of charge entering as exiting the region[^8]. So the total charge amount of charge exiting a region is *proportional* to the total amount of charge *in* the region[^9].
 
-The constant of proportionality (i.e. how much we need to multiply the charge in the region to get the total amount of charge leaving the region) is a number that will be important later in the story: this number is called the <em>**electric constant**,</em> and we write it as *ε*<sub>0</sub>.
+The constant of proportionality (i.e. how much we need to multiply the charge in the region to get the total amount of charge leaving the region) is a number that will be important later in the story: this number is called the <em>**electric constant**,</em> and we write it as $$\varepsilon_0$$.
 
 ### Faraday’s law
 
@@ -118,7 +118,7 @@ Ampère realized that when there was a straight wire carrying current, this indu
 <img src="/images/posts/a-brief-history-of-light/6.svg" alt="Ampère&#x27;s circuital law - Wikipedia" width="367" height="400" loading="lazy">
 </figure>
 
-Originally, this was all the rule said, a current induces a magnetic field proportional to the strength of the current. The constant of proportionality will again be important later, it is called *μ*<sub>0</sub>, the <em>**magnetic constant**</em>.
+Originally, this was all the rule said, a current induces a magnetic field proportional to the strength of the current. The constant of proportionality will again be important later, it is called $$\mu_0$$, the <em>**magnetic constant**</em>.
 
 However, Maxwell later decided to formalize all the rules of electricity and magnetism — including this rule — mathematically, and in so doing he noticed an issue. If you looked closely at the original rule, it said that if the electric field varied in a certain way, it would violate the conservation of charge, creating electric charge from nothing! In order to fix this mathematical issue, Maxwell added the “Maxwell correction” to Ampère’s law (thus it was dubbed the Ampère-Maxwell law). This was a minor correction, but it had major consequences!
 
@@ -148,7 +148,7 @@ So just from experimenting with magnets and coils in a lab, we can derive that t
 <img src="/images/posts/a-brief-history-of-light/7.png" alt="How do electromagnetic waves wave? - Physics Stack Exchange" width="498" height="349" loading="lazy">
 </figure>
 
-But the most fascinating thing of all was yet to come. We had good measurements of the electric constant *ε*<sub>0 </sub>as well as the magnetic constant *μ*<sub>0 </sub>from relatively simple experiments with dropping coils through wires and measuring the induced current. The wave equation had been studied since the 1700s and it had been well attested to that whatever multiplies the term on the right of the equation determines the *speed of the wave*.
+But the most fascinating thing of all was yet to come. We had good measurements of the electric constant $$\varepsilon_0$$ as well as the magnetic constant $$\mu_0$$ from relatively simple experiments with dropping coils through wires and measuring the induced current. The wave equation had been studied since the 1700s and it had been well attested to that whatever multiplies the term on the right of the equation determines the *speed of the wave*.
 
 Maxwell multiplied the two numbers together, and worked through the math of using that to determine the speed of the wave, and he concluded that *electromagnetic waves* have the speed *310,000* *kilometers per second*. Everyone knew that there was some error in the measurements of the constants, and of the speed of light, but these two numbers were so remarkably close that Maxwell concluded we had seen electromagnetic waves before — in fact, we’d *never seen anything else!* They are light!
 
@@ -198,7 +198,7 @@ The rest will have to be a story for another time…
     \nabla \cdot \mathbf{B} = 0
     $$
 
-    where **B** is the magnetic field. But don’t worry about this too much. I’m going to keep the formalism here for those who understand it, but the ideas don’t require it.
+    where $$\mathbf{B}$$ is the magnetic field. But don’t worry about this too much. I’m going to keep the formalism here for those who understand it, but the ideas don’t require it.
 
 [^8]: Unlike for magnetism, there is a relatively easy way to experimentally confirm this, which was [performed by Faraday in 1843](https://en.wikipedia.org/wiki/Faraday%27s_ice_pail_experiment).
 
@@ -208,7 +208,7 @@ The rest will have to be a story for another time…
     \nabla \cdot \mathbf{E} = \frac{\rho}{\varepsilon_{0}}
     $$
 
-    Where **E** is the electric field, and ρ is the charge density.
+    Where $$\mathbf{E}$$ is the electric field, and $$\rho$$ is the charge density.
 
 [^10]: The equation for this rule looks as follows:
 
@@ -232,7 +232,7 @@ The rest will have to be a story for another time…
     \nabla \times \mathbf{B} = \mu_{0} \mathbf{J} + \mu_{0}\varepsilon_{0} \frac{\partial \mathbf{E}}{\partial t}
     $$
 
-    We’re only talking about an environment where current, **J**, is 0, so we’ll ignore that going forward (i.e. we’re talking about a vacuum).
+    We’re only talking about an environment where current, $$\mathbf{J}$$, is 0, so we’ll ignore that going forward (i.e. we’re talking about a vacuum).
 
     Then we apply the curl trick to get:
 

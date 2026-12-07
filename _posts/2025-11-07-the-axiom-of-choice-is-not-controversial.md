@@ -43,7 +43,7 @@ Once we have this non-amenable group, we then find a “*paradoxical* decomposit
 
 Banach-Tarski then shows that there’s a copy of this non-amenable group, the free group on 2 elements, within rotations of the 3-dimensional ball[^6], and uses this group to divide the ball into different classes.
 
-Essentially, the classes are defined so that *a ~ b* iff there is some series of rotations, using this group, that moves *a* to *b*. You can then **choose** one representative from each of these classes. — this is where choice gets used — and then by carefully using the paradoxical decompositions of the free group, two copies of the original ball can be constructed.
+Essentially, the classes are defined so that $$a \sim b$$ iff there is some series of rotations, using this group, that moves $$a$$ to $$b$$. You can then **choose** one representative from each of these classes. — this is where choice gets used — and then by carefully using the paradoxical decompositions of the free group, two copies of the original ball can be constructed.
 
 All choice is doing here is letting you take the paradoxical behaviour of the free group on 2 elements, and *apply* it to the sphere. Sure, without choice you would be barred from applying it to the sphere, but that doesn’t really make the paradoxical behaviour go *away*. You’ve just stopped it from being realised in physical space. Choice is not to blame here! On to count 2!
 
@@ -53,17 +53,17 @@ All choice is doing here is letting you take the paradoxical behaviour of the fr
 
 ### Vitali sets
 
-Before I can jump into Vitali sets, I’ll first explain the very basics of measure theory (I promise I’ll be quick). A measure is something that basically assigns a “size” to a subset of the real numbers. This “size” should satisfy some nice properties and intuitions that we have about how “size” should work for the real numbers. I’ll quickly define the [classic measure](https://en.wikipedia.org/wiki/Lebesgue_measure), μ, on the real numbers. It works as follows:
+Before I can jump into Vitali sets, I’ll first explain the very basics of measure theory (I promise I’ll be quick). A measure is something that basically assigns a “size” to a subset of the real numbers. This “size” should satisfy some nice properties and intuitions that we have about how “size” should work for the real numbers. I’ll quickly define the [classic measure](https://en.wikipedia.org/wiki/Lebesgue_measure), $$\mu$$, on the real numbers. It works as follows:
 
-1. The measure between any two real numbers, μ(\[a,b\]) is equal to b-a. For example, the measure of \[0,1\] is 1, the measure of \[2,5\] is 3. It works exactly the way a fifth grader would tell you it should work.
+1. The measure between any two real numbers, $$\mu([a,b])$$ is equal to $$b-a$$. For example, the measure of $$[0,1]$$ is 1, the measure of $$[2,5]$$ is 3. It works exactly the way a fifth grader would tell you it should work.
 
-2. If I shift any set, then the measure stays the same. That is, it doesn’t matter “where” the set is. E.g. if μ(A) = 3, then μ(A + 4) = 3[^7].
+2. If I shift any set, then the measure stays the same. That is, it doesn’t matter “where” the set is. E.g. if $$\mu(A) = 3$$, then $$\mu(A + 4) = 3$$[^7].
 
-3. This measure also has the property that if I ask it, how “big” is the single number {4}, it tells me that the size of that single number is 0. This is true for any single number. Since a single number is just a “point” on a number line, it has no size.
+3. This measure also has the property that if I ask it, how “big” is the single number $$\{4\}$$, it tells me that the size of that single number is 0. This is true for any single number. Since a single number is just a “point” on a number line, it has no size.
 
-4. This measure also satisfies one other nice property. The key one for our purposes is that if we take two sets A and B with empty intersection[^8], then μ(A∪B) = μ(A) + μ(B).
+4. This measure also satisfies one other nice property. The key one for our purposes is that if we take two sets $$A$$ and $$B$$ with empty intersection[^8], then $$\mu(A\cup B) = \mu(A) + \mu(B)$$.
 
-   In fact, [this applies for countable unions of sets](https://mathworld.wolfram.com/CountableAdditivity.html), so that if we have countably many sets: A, B, C, …, where no element appears in any two sets, then μ(A∪B∪C∪…) = μ(A) + μ(B) + μ(C) + …
+   In fact, [this applies for countable unions of sets](https://mathworld.wolfram.com/CountableAdditivity.html), so that if we have countably many sets: $$A$$, $$B$$, $$C$$, …, where no element appears in any two sets, then $$\mu(A\cup B\cup C\cup\cdots) = \mu(A) + \mu(B) + \mu(C) + \cdots$$
 
 This seems fine, right? Wrong! This is where the Vitali sets come in.
 
@@ -75,17 +75,17 @@ Now consider the rest of the real numbers. The whole thing. We can start countin
 
 1. There are all the real numbers that are rational. Easy!
 
-2. There are all the real numbers that are a rational number plus √2. Great!
+2. There are all the real numbers that are a rational number plus $$\sqrt{2}$$. Great!
 
-3. There are all the real numbers that are a rational number plus π. Also great!
+3. There are all the real numbers that are a rational number plus $$\pi$$. Also great!
 
 4. There are all the real numbers that a rational number plus [Liouville’s constant](https://en.wikipedia.org/wiki/Liouville_number).
 
    … and so on.
 
-We can break up *all* the real numbers this way into different “shifts” of the rational numbers. Now, for each “shift,” there are many other shifts that would give us the same collection of real numbers, for example instead of shifting the rationals by π in step 3, I could’ve shifted them by π+1, π+2, π+0.5, etc.
+We can break up *all* the real numbers this way into different “shifts” of the rational numbers. Now, for each “shift,” there are many other shifts that would give us the same collection of real numbers, for example instead of shifting the rationals by $$\pi$$ in step 3, I could’ve shifted them by $$\pi+1$$, $$\pi+2$$, $$\pi+0.5$$, etc.
 
-So, let’s make a **choice** out of all of these shifts that I could’ve written — and that’s where the axiom of choice comes in. For each set, let’s choose a representative between 0 and 1 (so for the π set, we’d choose e.g. π-3). This creates a set which we’ll call the Set Of Crazy Reals.
+So, let’s make a **choice** out of all of these shifts that I could’ve written — and that’s where the axiom of choice comes in. For each set, let’s choose a representative between 0 and 1 (so for the $$\pi$$ set, we’d choose e.g. $$\pi-3$$). This creates a set which we’ll call the Set Of Crazy Reals.
 
 Now for this Set Of Crazy Reals: the representatives we’ve selected for each of our “shifts;” what is the measure of it? Well, let’s try to use this Set O.C.R. to cover all the reals between 0 and 1.
 
@@ -101,7 +101,7 @@ There’s actually a really easy way to do it! Which is to add all the rational 
 
 and so on. Eventually all the numbers between 0 and 1 will appear in one of these sets, and no two of these sets contain any of the same elements[^9]. Then, if this Set Of Crazy Reals is measurable, we can analyse the results using our measure rule from earlier.
 
-So the set \[0,1) is made up of countable unions of our Set Of Crazy Reals, which have just been shifted. If this Set Of Crazy Reals had measure 0, then \[0,1) would have to also have measure 0 (since it comes from adding a countable number of sets of measure 0 together). If this Set Of Crazy Reals had measure more than 0, let’s say 0.1; then \[0,1) is going to have *infinite* measure, since we’re adding infinitely many sets[^10] of measure 0.1 together to get all of \[0,1). So there’s a contradiction, it can’t be measurable!
+So the set $$[0,1)$$ is made up of countable unions of our Set Of Crazy Reals, which have just been shifted. If this Set Of Crazy Reals had measure 0, then $$[0,1)$$ would have to also have measure 0 (since it comes from adding a countable number of sets of measure 0 together). If this Set Of Crazy Reals had measure more than 0, let’s say 0.1; then $$[0,1)$$ is going to have *infinite* measure, since we’re adding infinitely many sets[^10] of measure 0.1 together to get all of $$[0,1)$$. So there’s a contradiction, it can’t be measurable!
 
 Now, where did the weirdness come from here. Well, to me it seems clear that really it came from the fact that the reals can be built out of a bunch of shifted rational numbers, right? But *everyone* agrees about *that*. The part where we chose a representative of each of those shifts didn’t seem to *add* any weirdness, it just *realised* it. In fact, if we didn’t have the axiom of choice, I think there’d be a weirder consequence. We could still build the reals out of shifted rationals, but there’d be no set to witness how it’s done. If there was no choice, that set would just be *banned* from existing at all.
 
@@ -135,15 +135,15 @@ Modern mathematicians all accept the axiom of choice for a reason — it’s ext
 
 [^3]: Or the history of the *philosophy* of maths — take your pick.
 
-[^4]: Which means, very simply, there is no way to assign to the collection of subsets of G a function μ such that μ(G) = 1 and for any subset of the group A and any element g in the group, μ(A) = μ(gA). For example, for finite groups it is easy to see that they’re amenable, for each subset A, you just take μ(A) = \|A\|/\|G\| (the size of A divided by the size of G).
+[^4]: Which means, very simply, there is no way to assign to the collection of subsets of $$G$$ a function $$\mu$$ such that $$\mu(G) = 1$$ and for any subset of the group $$A$$ and any element $$g$$ in the group, $$\mu(A) = \mu(gA)$$. For example, for finite groups it is easy to see that they’re amenable, for each subset $$A$$, you just take $$\mu(A) = \lvert A\rvert/\lvert G\rvert$$ (the size of $$A$$ divided by the size of $$G$$).
 
 [^5]: Not in the sense that more groups are provably non-amenable, in the sense that fewer groups are provably amenable.
 
 [^6]: Note that you need at least 3 dimensions here, since in 2 dimensions there’s “not enough space” for the free group to be realised.
 
-[^7]: A+4 here is just the set of every element in A plus 4. So if our original set was \[0,1\] our new set would be \[4,5\].
+[^7]: $$A+4$$ here is just the set of every element in $$A$$ plus 4. So if our original set was $$[0,1]$$ our new set would be $$[4,5]$$.
 
-[^8]: That is, there is no number that is in A and in B. A and B are entirely “disjoint.”
+[^8]: That is, there is no number that is in $$A$$ and in $$B$$. $$A$$ and $$B$$ are entirely “disjoint.”
 
 [^9]: Exercise left to the reader, but you can take it on faith if you prefer!
 

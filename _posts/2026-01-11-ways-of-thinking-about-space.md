@@ -76,11 +76,11 @@ This is an interesting ‘circle,’ but in practice its not actually that usefu
 
 The reason the circle has this pointy, square shape in this world is because these are all the same distance according to the metric:
 
-- travelling *one* length along the x-axis
+- travelling *one* length along the $$x$$-axis
 
-- travelling 0.5 along the x-axis and then 0.5 along the y-axis
+- travelling 0.5 along the $$x$$-axis and then 0.5 along the $$y$$-axis
 
-- travelling 0.8 along the y-axis and 0.2 along the x-axis
+- travelling 0.8 along the $$y$$-axis and 0.2 along the $$x$$-axis
 
 Moreover, this is surprisingly useful for measuring distance in the real world (in certain contexts), for example if I were trying to get around Manhattan, I would travel like this:
 
@@ -110,9 +110,9 @@ If we wanted to generalize our fundamental intuitive notion of distance, we migh
 
 - The distance between a point and itself is zero
 
-- The distance from *x* to *y* is the same as the distance from *y* to *x*
+- The distance from $$x$$ to $$y$$ is the same as the distance from $$y$$ to $$x$$
 
-- If I am travelling from point *x* to point *y*, and then on my return trip I travel from point *y* to point *z* and then from point *z* back to point *x*, I can’t have *travelled less distance* by making the extra trip to point *z*[^7].
+- If I am travelling from point $$x$$ to point $$y$$, and then on my return trip I travel from point $$y$$ to point $$z$$ and then from point $$z$$ back to point $$x$$, I can’t have *travelled less distance* by making the extra trip to point $$z$$[^7].
 
 All the distances that we described before have these properties, but these rules allow for weirder distance functions. For example, there is the “[British Rail Metric](https://math.stackexchange.com/questions/982063/having-difficulties-showing-the-triangle-inequality-of-metric-in-the-plane)” where you always have to travel *into* London, and then back *out*.
 
@@ -194,11 +194,11 @@ There are perhaps more interesting and more useful examples of how we can reconc
     d((x_{1},y_{1}),(x_{2},y_{2})) = \sqrt[3]{(x_{1}-x_{2})^{3} + (y_{1}-y_{2})^{3} }
     $$
 
-    But here we run into an issue, since if we substituted (1,2) and (0,0) into the formula (in that order, so that *(x1, y1)* became *(1,2)* and *(x2, y2)* became *(0,0)*) we would get a distance of +2.08. However, if we flipped the order, we would get a distance of *-2.08* — a different number! This is not what we want from a distance function. A distance from point A to point B should be the *same* as the distance from point B to point A, since you can always just retrace your steps. Also, the distance between two points should never be less than zero, so we just make sure to set all the differences we’re using to be positive.
+    But here we run into an issue, since if we substituted $$(1,2)$$ and $$(0,0)$$ into the formula (in that order, so that $$(x_{1},y_{1})$$ became $$(1,2)$$ and $$(x_{2},y_{2})$$ became $$(0,0)$$) we would get a distance of +2.08. However, if we flipped the order, we would get a distance of *-2.08* — a different number! This is not what we want from a distance function. A distance from point $$A$$ to point $$B$$ should be the *same* as the distance from point $$B$$ to point $$A$$, since you can always just retrace your steps. Also, the distance between two points should never be less than zero, so we just make sure to set all the differences we’re using to be positive.
 
 [^6]: These are also the rules mathematicians landed on.
 
-[^7]: Since otherwise you should have made the extra trip to point *z* the first time, and saved distance then. This is called the triangle inequality, since the motivating example is the following image:
+[^7]: Since otherwise you should have made the extra trip to point $$z$$ the first time, and saved distance then. This is called the triangle inequality, since the motivating example is the following image:
 
     <figure>
     <img src="/images/posts/ways-of-thinking-about-space/12.png" alt="" width="349" height="319" loading="lazy">

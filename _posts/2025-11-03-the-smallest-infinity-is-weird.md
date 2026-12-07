@@ -18,9 +18,9 @@ $$
 
 The first of these symbols refers to the fact that it is the “zeroth” infinity, i.e. the smallest infinity (or the first infinite cardinal number). The second of these symbols refers to the fact that the size of this infinity is the same as the size of all of the natural numbers. It is also the size of all the whole numbers (the third symbol). It is also the size of all rational numbers (an intuitively much larger-feeling set).
 
-It can also be described by imagining that we start counting: “0, 1, 2, 3, 4, …”. Once we have finished counting all of the natural numbers, the ordinal number that we stipulate comes next is referred to as ω (i.e. the last letter in the Greek alphabet — do you get it?) The number that comes next is ω+1, however the cardinality of this number is the same as that of ω, and we have to [keep counting for a while](https://en.wikipedia.org/wiki/First_uncountable_ordinal) before we reach something bigger.
+It can also be described by imagining that we start counting: “0, 1, 2, 3, 4, …”. Once we have finished counting all of the natural numbers, the ordinal number that we stipulate comes next is referred to as $$\omega$$ (i.e. the last letter in the Greek alphabet — do you get it?) The number that comes next is $$\omega+1$$, however the cardinality of this number is the same as that of $$\omega$$, and we have to [keep counting for a while](https://en.wikipedia.org/wiki/First_uncountable_ordinal) before we reach something bigger.
 
-[There are other larger infinities](https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument) than ω. Generally we write them as follows:
+[There are other larger infinities](https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument) than $$\omega$$. Generally we write them as follows:
 
 $$
 \aleph_{0}, \aleph_{1}, \aleph_{2}, ... \aleph_{\omega}, \aleph_{\omega+1},... \aleph_{2 \cdot \omega}, ...
@@ -40,15 +40,15 @@ $$
 
 This axiom says:
 
-> There is a set I with the following property. The empty set is contained in I, and whenever a set is contained in I, we know another set is contained in I which is “the set of: that original set in I union with the set of that original set”
+> There is a set $$I$$ with the following property. The empty set is contained in $$I$$, and whenever a set is contained in $$I$$, we know another set is contained in $$I$$ which is “the set of: that original set in $$I$$ union with the set of that original set”
 
 So you can imagine that this axiom builds this set step-by-step, as follows:
 
-1. At step 1 I contains only the empty set. (It has one element)
+1. At step 1 $$I$$ contains only the empty set. (It has one element)
 
-2. At step 2, I contains the empty set, along with the set of the empty set. (It has two elements)
+2. At step 2, $$I$$ contains the empty set, along with the set of the empty set. (It has two elements)
 
-3. At step 3, I contains the empty set, along with the set of the empty set, along with the set of (the set of the empty set and the empty set) (It has three elements).
+3. At step 3, $$I$$ contains the empty set, along with the set of the empty set, along with the set of (the set of the empty set and the empty set) (It has three elements).
 
    …
 
@@ -71,13 +71,13 @@ But it gets even weirder, because the smallest infinity does *not* behave simply
 <figcaption>Note that worldly cardinal does not even make the list. If it did, it would be right at the bottom. Chart of Cardinals from A. Kanamori’s <a href="https://www.amazon.co.uk/Higher-Infinite-Beginnings-Monographs-Mathematics/dp/3540888667">The Higher Infinite</a>.</figcaption>
 </figure>
 
-It is difficult to convey the size of these cardinals without going too far afield into a different topic altogether. Suffice it to say that the very largest ones are *large indeed*. Notice at the top of the diagram “0=1.” This corresponds to the fact that the hypothesis which we can add to ZFC that proves the existence of the very largest cardinals is a hypothesis which makes our theory inconsistent ([as then it proves anything](https://en.wikipedia.org/wiki/Principle_of_explosion)).
+It is difficult to convey the size of these cardinals without going too far afield into a different topic altogether. Suffice it to say that the very largest ones are *large indeed*. Notice at the top of the diagram “$$0=1$$.” This corresponds to the fact that the hypothesis which we can add to ZFC that proves the existence of the very largest cardinals is a hypothesis which makes our theory inconsistent ([as then it proves anything](https://en.wikipedia.org/wiki/Principle_of_explosion)).
 
 It is the case that aleph zero behaves like a measurable cardinal relative to finite set theory[^3]. I think this should communicate some of the enormity of the smallest infinity relative to everything finite. It is so enormous that it is about halfway up on the list of “really enormous cardinals that we can’t even prove exist.” It only feels small, because it is the smallest one we have, but relative to everything that comes before it, it is truly gargantuan.
 
 ## Reason 3 - The powerset of Aleph Zero might be enormous
 
-Okay, this one is a little bit of a cop out, but hear me out. The powerset of a set does give us some indication of how many multitudes that set contains. For example, if I said the powerset of a finite set were below 2^100, you would immediately know that such a set could only contain 100 elements. If we take our same intuitions from the finite case over to the infinite case[^4], we are left with a stunning realisation of the multitudes that might be contained in aleph zero.
+Okay, this one is a little bit of a cop out, but hear me out. The powerset of a set does give us some indication of how many multitudes that set contains. For example, if I said the powerset of a finite set were below $$2^{100}$$, you would immediately know that such a set could only contain 100 elements. If we take our same intuitions from the finite case over to the infinite case[^4], we are left with a stunning realisation of the multitudes that might be contained in aleph zero.
 
 It is consistent with ZF(C) that the power set of aleph zero (which I will call [beth one](https://en.wikipedia.org/wiki/Beth_number)) can be a massive cardinal. It is possible to force a model of ZFC where beth one is arbitrarily large. For one example, we could force
 

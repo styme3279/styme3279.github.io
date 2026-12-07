@@ -33,7 +33,7 @@ Categories can represent very simple relationships, for example we could just ta
 
 There always needs to be an “*identity morphism*” from an object to itself which we’ve included above[^3]. In general, there can be more morphisms from an object to itself than just the identity morphism, or more than 1 morphism from any object to any other object — though neither of those are the case in the category above.
 
-To be a category, we also need to be able to compose morphisms, so that if there is a morphism from 1 to 2, and a morphism from 2 to 3, there must be a morphism from 1 to 3. You can see that the diagram above *does* satisfy this, because 1 is less than or equal to 2 and 2 is less than or equal to 3 so *also* 1 is less than or equal to 3. So this is indeed a category.
+To be a category, we also need to be able to compose morphisms, so that if there is a morphism from $$1$$ to $$2$$, and a morphism from $$2$$ to $$3$$, there must be a morphism from $$1$$ to $$3$$. You can see that the diagram above *does* satisfy this, because $$1$$ is less than or equal to $$2$$ and $$2$$ is less than or equal to $$3$$ so *also* $$1$$ is less than or equal to $$3$$. So this is indeed a category.
 
 The other rule that we need to follow is something called [associativity](https://en.wikipedia.org/wiki/Associative_property#Examples). This says simply that how we decide to group operations together doesn’t matter. However, this property is pretty intuitive, and it just means that operations work how you would “expect them to,” so we’ll just breeze past it[^4].
 
@@ -43,7 +43,7 @@ $$
 \{1, 2, 3\} \rightarrow \{4,5\}
 $$
 
-Then there are different morphisms that the arrow could represent, all valid, since there are lots of different functions from the set {1,2,3} to the set {4,5}[^6]. This is a more similar category to the ones we’ll be talking about, since morphisms in our category will be some kind of function from one object to another object. I’ll note that in the category **Set**, the identity morphism on each set is the function that sends each element of the set to itself.
+Then there are different morphisms that the arrow could represent, all valid, since there are lots of different functions from the set $$\{1,2,3\}$$ to the set $$\{4,5\}$$[^6]. This is a more similar category to the ones we’ll be talking about, since morphisms in our category will be some kind of function from one object to another object. I’ll note that in the category **Set**, the identity morphism on each set is the function that sends each element of the set to itself.
 
 ## The Category of Biological Systems
 
@@ -91,7 +91,7 @@ One example of how general functors can be is the *“trivial”* functor from a
 <img src="/images/posts/it-categorically-makes-sense-to-care/2.png" alt="" width="224" height="301" loading="lazy">
 </figure>
 
-And the “*trivial”* functor maps every object to **1**, and maps every morphism to Id₁, and this is a valid functor. It really can be as basic as that!
+And the “*trivial”* functor maps every object to **1**, and maps every morphism to $$\mathrm{Id}_1$$, and this is a valid functor. It really can be as basic as that!
 
 ## Two Functors From Biological Systems
 
@@ -107,13 +107,13 @@ You might be wondering why we’ve defined these two functors, well, this is whe
 
 A natural transformation is a mapping *between* functors. This is where category theory starts to get really *categorical* and we’re able to exploit the fact that our definitions were so general to build something interesting on top of them. A natural transformation is a way to see how one functor can transform into another functor.
 
-It’s difficult to give a simple example of a natural transformation that doesn’t rely on mathematical knowledge[^14], but I’ll do my best! Let’s first start with our category of ordered numbers, **Num**, from before. Let’s define a functor from the category **Num** into the category **Set** which sends each number to the product of the singleton set of that number with the set {0,1}. So that our functor looks something like this:
+It’s difficult to give a simple example of a natural transformation that doesn’t rely on mathematical knowledge[^14], but I’ll do my best! Let’s first start with our category of ordered numbers, **Num**, from before. Let’s define a functor from the category **Num** into the category **Set** which sends each number to the product of the singleton set of that number with the set $$\{0,1\}$$. So that our functor looks something like this:
 
 <figure>
 <img src="/images/posts/it-categorically-makes-sense-to-care/3.png" alt="" width="214" height="301" loading="lazy">
 </figure>
 
-So the new objects are essentially the original objects product with the set {0,1}. We also need to say what the new morphisms are. Remember that the original morphisms in **Num** went from any number to any number that is greater than or equal to that number. After we’ve applied our functor, the new morphisms will map the lesser number to the greater number as a function on elements of sets. We need to handle the {0,1} components though, and on those we’ll just define that the function behaves as the identity. Let’s look at a quick example:
+So the new objects are essentially the original objects product with the set $$\{0,1\}$$. We also need to say what the new morphisms are. Remember that the original morphisms in **Num** went from any number to any number that is greater than or equal to that number. After we’ve applied our functor, the new morphisms will map the lesser number to the greater number as a function on elements of sets. We need to handle the $$\{0,1\}$$ components though, and on those we’ll just define that the function behaves as the identity. Let’s look at a quick example:
 
 Before we applied the functor, one morphism we had was:
 
@@ -121,15 +121,15 @@ $$
 2 \to 5
 $$
 
-Which represents that 2 is less than or equal to 5. Then after applying the functor, the morphism would be:
+Which represents that $$2$$ is less than or equal to $$5$$. Then after applying the functor, the morphism would be:
 
 $$
 \{2\} \times \{0,1\} \to \{5\} \times \{0,1\}
 $$
 
-And our new *function* would map (2,0) to (5,0) and (2,1) to (5,1).
+And our new *function* would map $$(2,0)$$ to $$(5,0)$$ and $$(2,1)$$ to $$(5,1)$$.
 
-This functor, let’s call it the **Duplicative** functor, looks very similar to the **Single** functor we defined between **Num** and **Set** earlier. The *Single* functor just mapped **Num** to **Set** without the additional product by {0,1}. Is there a way we can capture the similarity between these functors formally? Yes, we can, using *natural transformations*.
+This functor, let’s call it the **Duplicative** functor, looks very similar to the **Single** functor we defined between **Num** and **Set** earlier. The *Single* functor just mapped **Num** to **Set** without the additional product by $$\{0,1\}$$. Is there a way we can capture the similarity between these functors formally? Yes, we can, using *natural transformations*.
 
 The *natural* *transformation* we will make will operate *between these two functors* from **Num** to **Set**[^15]. A natural transformation will always be between functors, not between categories.
 
@@ -139,13 +139,13 @@ $$
 \chi_{n} = f : \{n\} \to \{(n,0)\}
 $$
 
-That is, for each number in **Num**, the morphism we choose in **Set** is the function from {n} to {(n,0)}. What makes this transformation *natural* is the fact that it doesn’t matter in which order we perform the morphisms in the new category and the natural transformation. To spell this out in more detail:
+That is, for each number in **Num**, the morphism we choose in **Set** is the function from $$\{n\}$$ to $$\{(n,0)\}$$. What makes this transformation *natural* is the fact that it doesn’t matter in which order we perform the morphisms in the new category and the natural transformation. To spell this out in more detail:
 
-1. We could first apply the natural transformation, takins us from {n} to {(n,0)}. Then we apply a morphism in **Set** which we get from our **Duplicative** functor. This morphism maps {(n,0)} to {(m,0)} for some *m* which is greater than or equal to *n*.
+1. We could first apply the natural transformation, takins us from $$\{n\}$$ to $$\{(n,0)\}$$. Then we apply a morphism in **Set** which we get from our **Duplicative** functor. This morphism maps $$\{(n,0)\}$$ to $$\{(m,0)\}$$ for some $$m$$ which is greater than or equal to $$n$$.
 
-2. Or we could first apply the morphism in **Set** which we get from our **Single** functor, which maps {n} to {m{ for some m which is greater than or equal to n. Then we can apply our natural transformation which takes us from {m} to {(m,0)}.
+2. Or we could first apply the morphism in **Set** which we get from our **Single** functor, which maps $$\{n\}$$ to $$\{m\{$$ for some $$m$$ which is greater than or equal to $$n$$. Then we can apply our natural transformation which takes us from $$\{m\}$$ to $$\{(m,0)\}$$.
 
-Notice that, whatever order we apply them, we end up with {(m,0)} — the *same thing*. This is because there is some sense in which the two functors are *doing* the same thing[^16]. This is what makes the transformation a natural transformation.
+Notice that, whatever order we apply them, we end up with $$\{(m,0)\}$$ — the *same thing*. This is because there is some sense in which the two functors are *doing* the same thing[^16]. This is what makes the transformation a natural transformation.
 
 Okay, that was a lot of abstraction, is there a payoff for it?
 
@@ -177,7 +177,7 @@ Finally, I’ll reiterate, I think this is not the only good argument for shrimp
 
 [^2]: I think I’m what you might call a physicalist functionalist, who does not believe in substrate-dependence. That is, I think consciousness arises physically and is purely a physical phenomenon, but that it arises out of an interplay of functional properties of systems, not as a result of the makeup of that system alone. I’m sure there are many great arguments against this position (some of which I already know), but it’s really not the main point of this particular essay.
 
-[^3]: And these identities make sense in this case, since 1 is less than or equal to 1! Occasionally you will see people omit these when categories are explicitly written out, to avoid cluttering up diagrams.
+[^3]: And these identities make sense in this case, since $$1$$ is less than or equal to $$1$$! Occasionally you will see people omit these when categories are explicitly written out, to avoid cluttering up diagrams.
 
 [^4]: If it feels too intuitive to be worth mentioning, that’s because it kind of is!
 
@@ -207,7 +207,7 @@ Finally, I’ll reiterate, I think this is not the only good argument for shrimp
 
 [^14]: If you want an example that does utilize existing mathematical knowledge then the classic example is the natural transformation from a vector space to its double dual, which has a natural transformation with the identity functor on a vector space.
 
-[^15]: A natural transformation always has to be between two functors from one category C, to another category D. If we had e.g. a functor from C to D, and a functor from C to E, we would not be able to create a natural transformation.
+[^15]: A natural transformation always has to be between two functors from one category $$C$$, to another category $$D$$. If we had e.g. a functor from $$C$$ to $$D$$, and a functor from $$C$$ to $$E$$, we would not be able to create a natural transformation.
 
 [^16]: In fact, we can also see the sense in which the **Duplicative** functor really is just a duplication of the **Identity** functor, by seeing that there are two natural transformations here. We could instead have chosen our morphism to be:
 

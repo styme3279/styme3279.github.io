@@ -13,13 +13,13 @@ However, some like to subscribe to Longtermism but not give their distant, dista
 
 Most forms of Weak Longtermism are formalized using a moral discounting rate. This is a way to assign moral weights so that the further in the future someone is, the less value they have.
 
-Often this discounting rate is chosen to be exponential, so that the moral worth assigned to person A\_t who will be alive at some future time, t years away, is given by:
+Often this discounting rate is chosen to be exponential, so that the moral worth assigned to person $$A_t$$ who will be alive at some future time, $$t$$ years away, is given by:
 
 $$
 \text{Moral weight}(A_{t}) = e^{-\delta t}
 $$
 
-where δ is some (positive) constant. A larger δ means we discount faster, so that people in the far future are given *much* less moral weight than people alive today; a smaller delta means we discount slower, so that people in the far future are given only *moderately* less moral weight than people alive today.
+where $$\delta$$ is some (positive) constant. A larger $$\delta$$ means we discount faster, so that people in the far future are given *much* less moral weight than people alive today; a smaller delta means we discount slower, so that people in the far future are given only *moderately* less moral weight than people alive today.
 
 An [exponential discounting rate](https://en.wikipedia.org/wiki/Exponential_discounting) is chosen because it makes moral judgements consistent at different times. For example, if I were to make judgements about Person A, who will be alive in 50 years, and Person A has to make judgements about Person B, who will be alive 50 years after Person A, the weight that I give to Person A will be the same as the weight that Person A gives to B. The exponential function is the only (continuous) function that satisfies this condition, and so moral weights are time-independent.
 
@@ -29,7 +29,7 @@ However, under this theory:
 
 To see why this is the case, we need to take a quick detour into [special relativity](https://en.wikipedia.org/wiki/Special_relativity). You may have heard under relativity (our current best scientific theory) time isn’t absolute — it depends on the observer’s frame of reference. The Weak Longtermist is stuck in some very *classical* thinking, but we’re all relativists now[^1], and relativity can reveal issues in Weak Longtermism that people would often rather ignore.
 
-For simplicity, we’ll consider a diagram with only one spatial dimension along the x-axis, and time along the y-axis.
+For simplicity, we’ll consider a diagram with only one spatial dimension along the $$x$$-axis, and time along the $$y$$-axis.
 
 <figure>
 <img src="/images/posts/relatively-longtermist/1.png" alt="" width="548" height="428" loading="lazy">
@@ -50,7 +50,7 @@ Now what happens if we try to apply the Weak Longtermist’s discount rule to tw
 <img src="/images/posts/relatively-longtermist/2.png" alt="" width="514" height="414" loading="lazy">
 </figure>
 
-In this situation, person A will assign a moral weight of eᐨ⁵⁰ — we’ll assume that δ=1 from here on out for simplicity — to Person B. However, due to relativity, this isn’t quite so simple.
+In this situation, person A will assign a moral weight of $$e^{-50}$$ — we’ll assume that $$\delta=1$$ from here on out for simplicity — to Person B. However, due to relativity, this isn’t quite so simple.
 
 ## What if Person A was moving at 80% of the speed of light?
 

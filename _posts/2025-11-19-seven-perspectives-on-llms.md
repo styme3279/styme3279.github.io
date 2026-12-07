@@ -222,6 +222,6 @@ However, you don’t need to agree with me. I hope this post has left you in a m
     F_{n} = -\log \int_{\mathbb{R}^{d}} e^{-nL_{n}(w)} \varphi(w) dw
     $$
 
-    where n is the number of datapoints, we integrate over all possible parameters, L\_n is the loss function for the weights, and φ(w) is the prior probability of parameters — but don’t worry about it too much.
+    where $$n$$ is the number of datapoints, we integrate over all possible parameters, $$L_n$$ is the loss function for the weights, and $$\varphi(w)$$ is the prior probability of parameters — but don’t worry about it too much.
 
 [^21]: It says a lot of other things too, but much like the free-energy people, I’m going to approximate to first-order!

@@ -38,17 +38,17 @@ In fact, there are models for all consistent mathematical theories — that is, 
 
 ## I. What is the Constructible Universe?
 
-The Constructible Universe of sets, often referred to as **L**, is one of these models of set theory. It is — in some ways — the *simplest* model of set theory. It was defined first by Gödel in 1938. It is often the model that lay-people have in mind when they think about “the Universe of sets.”
+The Constructible Universe of sets, often referred to as $$\mathbf{L}$$, is one of these models of set theory. It is — in some ways — the *simplest* model of set theory. It was defined first by Gödel in 1938. It is often the model that lay-people have in mind when they think about “the Universe of sets.”
 
 It was built by Gödel in stages, as follows:
 
-1. At the first stage of building **L**, we say that “**L** nought,” is just the empty set. There is nothing in our universe yet.
+1. At the first stage of building $$\mathbf{L}$$, we say that “$$\mathbf{L}$$ nought,” is just the empty set. There is nothing in our universe yet.
 
-2. At each subsequent stage, we add all the sets that can be defined from the stage before. So at the second stage “**L** one,” we can define the empty set. Therefore **“L** one” is just the set that contains the empty set.
+2. At each subsequent stage, we add all the sets that can be defined from the stage before. So at the second stage “$$\mathbf{L}$$ one,” we can define the empty set. Therefore **“$$\mathbf{L}$$** one” is just the set that contains the empty set.
 
-3. We keep doing this forever. At some points, we’ll need to “reach an infinity.” At this point, we take *every set* we have defined so far, and bundle them *all* up into a new set, which we call “**L** some-infinity.” And then we keep going.
+3. We keep doing this forever. At some points, we’ll need to “reach an infinity.” At this point, we take *every set* we have defined so far, and bundle them *all* up into a new set, which we call “$$\mathbf{L}$$ some-infinity.” And then we keep going.
 
-So, for example, once we reach the first “**L** infinity,” we bundle everything up. We then use the second step in our recipe to get to “**L** infinity plus one”, “**L** infinity plus two,” and so on until we have to reach “**L** infinity times two,” where we apply our third step again, bundling everything up.
+So, for example, once we reach the first “$$\mathbf{L}$$ infinity,” we bundle everything up. We then use the second step in our recipe to get to “$$\mathbf{L}$$ infinity plus one”, “$$\mathbf{L}$$ infinity plus two,” and so on until we have to reach “$$\mathbf{L}$$ infinity times two,” where we apply our third step again, bundling everything up.
 
 (I should say, that although there are such entities as “infinity plus one,” “infinity plus two,” they are not *bigger* than infinity, they just *come after* infinity in *order*, but not in size — don’t worry about it too much[^3]).
 
@@ -58,9 +58,9 @@ If we step back, and consider the *class*[^5] of all sets you will eventually bu
 
 The reason that Gödel built this structure was to prove that the Continuum hypothesis ([the first of Hilbert’s 23 problems](https://en.wikipedia.org/wiki/Hilbert%27s_problems#List_of_Hilbert%E2%80%99s_problems) for mathematicians in the 20th century) is consistent with set theory. The continuum hypothesis says that there is no “intermediate size” between the size of the whole numbers, and the size of the real numbers.
 
-**L** believes that the continuum hypothesis is true, and so long as set theory is consistent, **L** must also exist. So it must be possible to have a version of set theory that believes the continuum hypothesis — much like it is possible to have a version of geometry that believes the parallel postulate.
+$$\mathbf{L}$$ believes that the continuum hypothesis is true, and so long as set theory is consistent, $$\mathbf{L}$$ must also exist. So it must be possible to have a version of set theory that believes the continuum hypothesis — much like it is possible to have a version of geometry that believes the parallel postulate.
 
-So why not accept the continuum hypothesis is true, say that **L** *is* set theory, and all that remains for mathematicians is to analyze **L**. Set theory by itself is not able to prove that there’s anything *outside of* **L**. It looks rather tempting…
+So why not accept the continuum hypothesis is true, say that $$\mathbf{L}$$ *is* set theory, and all that remains for mathematicians is to analyze $$\mathbf{L}$$. Set theory by itself is not able to prove that there’s anything *outside of* $$\mathbf{L}$$. It looks rather tempting…
 
 ## II. Forcing us to look again
 
@@ -68,11 +68,11 @@ In 1963, depending on who you ask, Paul Cohen either: destroyed the dream that w
 
 The method he used to do this was called *forcing*. Explaining forcing in a rigorous manner here would be impossible, but let me attempt to briefly outline the idea in two not-so-easy steps!
 
-First, we begin with the **L** we built. [It is a fact ](https://en.wikipedia.org/wiki/L%C3%B6wenheim%E2%80%93Skolem_theorem)that if there is *some* model of a theory, no matter how big, then there is a model of that theory which contains only *countably many elements*.
+First, we begin with the $$\mathbf{L}$$ we built. [It is a fact ](https://en.wikipedia.org/wiki/L%C3%B6wenheim%E2%80%93Skolem_theorem)that if there is *some* model of a theory, no matter how big, then there is a model of that theory which contains only *countably many elements*.
 
-Let’s pause here and realize that something weird is happening. There is a countable structure that believes everything that **L** believes, including that there are *uncountable sets —* yet every set in this structure *is* countable: the structure *itself* is countable! This is known as [Skolem’s paradox](https://en.wikipedia.org/wiki/Skolem%27s_paradox#), and it is *strange.* Essentially, the explanation of the paradox is to realize that “uncountable” just means “not countable” — there is not a function that counts all the elements in the set. From our perspective, looking at this model, we can see that *of course* the sets it contains are *actually* countable. However, this model cannot *see* the function that counts the elements in the “uncountable” set. So from within the model this set is uncountable — are you starting to see why [Cantor went crazy](https://en.wikipedia.org/wiki/Georg_Cantor#Later_years_and_death) yet?
+Let’s pause here and realize that something weird is happening. There is a countable structure that believes everything that $$\mathbf{L}$$ believes, including that there are *uncountable sets —* yet every set in this structure *is* countable: the structure *itself* is countable! This is known as [Skolem’s paradox](https://en.wikipedia.org/wiki/Skolem%27s_paradox#), and it is *strange.* Essentially, the explanation of the paradox is to realize that “uncountable” just means “not countable” — there is not a function that counts all the elements in the set. From our perspective, looking at this model, we can see that *of course* the sets it contains are *actually* countable. However, this model cannot *see* the function that counts the elements in the “uncountable” set. So from within the model this set is uncountable — are you starting to see why [Cantor went crazy](https://en.wikipedia.org/wiki/Georg_Cantor#Later_years_and_death) yet?
 
-Okay, now on to the second and final step. This countable model that’s been created — which believes and proves everything that **L** believes and proves — has a copy of the “real numbers[^7]” within it. Within **L,** there is no size of infinity that lies between the real numbers and the whole numbers, so this countable model must think the same thing. However, from the outside we can see that this countable model can see *barely any* of the real numbers. From the outside, the “real numbers” of this model are *countable*! We know that there are more *real* real numbers than that.
+Okay, now on to the second and final step. This countable model that’s been created — which believes and proves everything that $$\mathbf{L}$$ believes and proves — has a copy of the “real numbers[^7]” within it. Within **$$\mathbf{L}$$,** there is no size of infinity that lies between the real numbers and the whole numbers, so this countable model must think the same thing. However, from the outside we can see that this countable model can see *barely any* of the real numbers. From the outside, the “real numbers” of this model are *countable*! We know that there are more *real* real numbers than that.
 
 So we think of a clever trick we can play on this model. Under cover of darkness, we sneak in and add a new collection of real numbers — we <em>**force**</em> it to see more real numbers[^8], being careful not to break any of the axioms of set theory that the model believes in. We add only countably many of them, but it’s enough that this model now believes that the number of real numbers it can see is not the *first uncountable infinity,* there are *the second uncountable infinity* many real numbers! There are too many real numbers in this model — enough that it thinks it can squeeze the first uncountable infinity between the number of whole numbers and the number of real numbers. So this model still satisfies the axioms of set theory, and yet it doesn’t agree with the continuum hypothesis!
 
@@ -82,11 +82,11 @@ But the consequences of Cohen’s method went far beyond the continuum hypothesi
 
 So set theorists started to believe that there is no one model of set theory. That set theory is destined to forever be another branch of mathematics like geometry — where you can believe what you want to believe and analyze whichever model interests you the most. Set theorists began to let a thousand flowers bloom, and even argue that this was the *correct* philosophical interpretation of the results that had occurred up to this point. This is the pluralist/multiverse view of set theory. They were arguing that it was the correct one — or at least the one we *ought* to adopt.
 
-## III. The Return of L
+## III. The Return of $$\mathbf{L}$$
 
 Yet those who wished for there to be one true *Universe of Sets* never quite went away. There were always those who thought that one day we could reconcile our desire to have a strong set theory with our intuitions for how sets should behave: “Wouldn’t it be nice if the continuum hypothesis *were* true?” they would argue, “Can’t we agree on *the one True Universe?*” These acolytes would argue that we have all agreed on a single version of the whole numbers for number theory, and a single version of the real numbers for analysis, why can we not do the same thing for set theory?
 
-To this end, Hugh Woodin has proposed a field of research aimed at showing that there exists a structure — Ultimate **L** — that functions very similarly to **L**, and yet is much stronger than it. Those who believe in a true Universe of Sets think that there is strong evidence for very large numbers. Numbers so large that you cannot prove that they exist from set theory alone. However, if we could construct a structure like **L**, that is also able to contain these large numbers, all of a sudden, this Ultimate **L** looks a lot more appealing compared to the multiverse of sets we’ve been able to garner from forcing. If we can all agree on it, we can finally decide the *truth* of statements like the continuum hypothesis. Unfortunately, as yet, the project developing Ultimate **L** remains conjectural, and even if it’s shown to work, the committed pluralist can just add it to their collection of multiverses!
+To this end, Hugh Woodin has proposed a field of research aimed at showing that there exists a structure — Ultimate $$\mathbf{L}$$ — that functions very similarly to $$\mathbf{L}$$, and yet is much stronger than it. Those who believe in a true Universe of Sets think that there is strong evidence for very large numbers. Numbers so large that you cannot prove that they exist from set theory alone. However, if we could construct a structure like $$\mathbf{L}$$, that is also able to contain these large numbers, all of a sudden, this Ultimate $$\mathbf{L}$$ looks a lot more appealing compared to the multiverse of sets we’ve been able to garner from forcing. If we can all agree on it, we can finally decide the *truth* of statements like the continuum hypothesis. Unfortunately, as yet, the project developing Ultimate $$\mathbf{L}$$ remains conjectural, and even if it’s shown to work, the committed pluralist can just add it to their collection of multiverses!
 
 ## IV. Conclusion
 

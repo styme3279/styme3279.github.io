@@ -35,7 +35,7 @@ $$
 \Box A \rightarrow A
 $$
 
-*Brief justification.* This one is pretty easy. It says only that if it is *necessary* that A is true (i.e. there is no world where A is false), then A must also just actually be true. We won’t really need to use this rule.
+*Brief justification.* This one is pretty easy. It says only that if it is *necessary* that $$A$$ is true (i.e. there is no world where $$A$$ is false), then $$A$$ must also just actually be true. We won’t really need to use this rule.
 
 #### Rule 2
 
@@ -43,13 +43,13 @@ $$
 \Box(A \rightarrow B) \rightarrow (\Box A \rightarrow \Box B)
 $$
 
-*Brief justification*. This rule states that if it is *necessary* that “A implies B,” then if it is *necessary* that A is true, it is also *necessary* that B is true. You can imagine this as saying the following:
+*Brief justification*. This rule states that if it is *necessary* that “$$A$$ implies $$B$$,” then if it is *necessary* that $$A$$ is true, it is also *necessary* that $$B$$ is true. You can imagine this as saying the following:
 
-1. Suppose that there are no worlds where A is true and B is not true (so that it is *necessary* that A implies B).
+1. Suppose that there are no worlds where $$A$$ is true and $$B$$ is not true (so that it is *necessary* that $$A$$ implies $$B$$).
 
-2. Then also, if in every world A *is* true.
+2. Then also, if in every world $$A$$ *is* true.
 
-3. Then in every world B is *also* true.
+3. Then in every world $$B$$ is *also* true.
 
 #### Rule 3
 
@@ -57,7 +57,7 @@ $$
 \Diamond A \rightarrow \Box \Diamond A
 $$
 
-*Brief justification.* This rule says that if it is *possible* for A to be true, then it is *necessary* that A is possibly true. That is, if in some world it is possible for A to have been true (so that A is contingent), then it is also *necessary* that A *could* have been true, so that A could have been true in *any world*.
+*Brief justification.* This rule says that if it is *possible* for $$A$$ to be true, then it is *necessary* that $$A$$ is possibly true. That is, if in some world it is possible for $$A$$ to have been true (so that $$A$$ is contingent), then it is also *necessary* that $$A$$ *could* have been true, so that $$A$$ could have been true in *any world*.
 
 This is the most contentious rule of *S5*, but it is equivalent to some other rules that are less contentious — I think it’s not so bad. But you already know the final stop on this train — you may choose to get off here, though I would recommend a later station.
 
@@ -81,7 +81,7 @@ $$
 (P(\varphi) \wedge \Box \; \forall x \;( \varphi(x) \rightarrow \psi(x))) \rightarrow P(\psi)
 $$
 
-I know it’s starting to look scary — but I promise it’s not as bad as it looks. The *P* that appears here is one of those “properties of properties” I mentioned just before. It says only that “this property is *perfect*”.
+I know it’s starting to look scary — but I promise it’s not as bad as it looks. The $$P$$ that appears here is one of those “properties of properties” I mentioned just before. It says only that “this property is *perfect*”.
 
 The sentence above says, therefore, that “If property 1 is perfect, and it it is necessarily true that whenever an object has property 1 it must also have property 2, then property 2 must also be perfect.”
 
@@ -151,9 +151,9 @@ Then the *perfect-generating* property of a triangle would be the property of �
 
 To describe the logic of the statement more explicitly, it says:
 
-> We say property 1 is a *perfect-generating* property of X iff X has property 1, *and* for any other perfect property 2, if X has property 2, then anything else that has property 1 must *necessarily* (i.e. in all possible worlds) also have property 2.
+> We say property 1 is a *perfect-generating* property of $$X$$ iff $$X$$ has property 1, *and* for any other perfect property 2, if $$X$$ has property 2, then anything else that has property 1 must *necessarily* (i.e. in all possible worlds) also have property 2.
 
-So it cannot be the case that there is some Y that has the *perfect-generating* property of X, and yet X has some perfect property that Y does not have. In fact, there is *no* *world* where that happens — it is *necessary* that anything with this *perfect-generating* property also has all the other perfect properties of anything else with that same *perfect-generating* property.
+So it cannot be the case that there is some $$Y$$ that has the *perfect-generating* property of $$X$$, and yet $$X$$ has some perfect property that $$Y$$ does not have. In fact, there is *no* *world* where that happens — it is *necessary* that anything with this *perfect-generating* property also has all the other perfect properties of anything else with that same *perfect-generating* property.
 
 Note that this doesn’t mean that the “*perfect-generating*” property is itself a perfect property (although it will be whenever we use it in the proof).
 
@@ -203,7 +203,7 @@ $$
 \text{Thm 1.  } \Diamond \; \exists x \; G(x)
 $$
 
-This says “it is possible for there to exist an X, such that X is God.”
+This says “it is possible for there to exist an $$X$$, such that $$X$$ is God.”
 
 We prove this using axiom 3, which stated that any perfect property must have the property that it is *possible* that something instantiates that perfect property.
 
@@ -217,7 +217,7 @@ $$
 \text{Axiom 4.  } P(G)
 $$
 
-So, just by replacing the φ in axiom 3 with G, it follows that it must be *possible* for there to exist a God.
+So, just by replacing the $$\varphi$$ in axiom 3 with $$G$$, it follows that it must be *possible* for there to exist a God.
 
 #### Theorem 2
 
@@ -225,7 +225,7 @@ $$
 \text{Thm 2.}\; \; G(x) \rightarrow G \;\text{ess}\; x
 $$
 
-This says that “If there is an X with the property of Being God, then Being God is a *perfect-generating* property of that X,” i.e. it captures all the other perfect properties that such an X would have.”
+This says that “If there is an $$X$$ with the property of Being God, then Being God is a *perfect-generating* property of that $$X$$,” i.e. it captures all the other perfect properties that such an $$X$$ would have.”
 
 This is a more involved derivation, so let’s go step by step. What we need to show is that if there is something with the property of “Being God”, then it satisfies the definition of a *perfect-generating* property. So let’s look at definition 2 more closely.
 
@@ -233,9 +233,9 @@ $$
 \varphi \; \text{ess} \; x \leftrightarrow \varphi(x) \wedge \forall \psi \;(\psi(x) \wedge P(\psi) \rightarrow \Box \; \forall y \; (\varphi(y) \rightarrow \psi(y))))
 $$
 
-So we need to show the conjunction on the right holds when φ is replaced with G. It is clear that the first clause of the conjunction holds, i.e. if something has the property of “Being God,” then it has the property of “Being God.” That was easy!
+So we need to show the conjunction on the right holds when $$\varphi$$ is replaced with $$G$$. It is clear that the first clause of the conjunction holds, i.e. if something has the property of “Being God,” then it has the property of “Being God.” That was easy!
 
-The trickier part is showing the second clause. This says that for any property ψ, if God has that property and that property is positive, then it is *necessarily* the case that whenever *anything* has the property of “Being God,” it must also have that positive property ψ.
+The trickier part is showing the second clause. This says that for any property $$\psi$$, if God has that property and that property is positive, then it is *necessarily* the case that whenever *anything* has the property of “Being God,” it must also have that positive property $$\psi$$.
 
 Let’s begin by again noting the definition of God
 
@@ -249,7 +249,7 @@ $$
 \forall y \; (G(y) \rightarrow \forall \psi(P(\psi) \rightarrow \psi(y)))
 $$
 
-This is basically just a restatement of our definition. It’s saying for *anything* which has the property of “Being God,” it also satisfies our definition of “Being God.” We’ve also replaced φ with ψ, just so it eventually lines up with our definition of a *perfect-generating* property — but we could’ve replaced it with anything.
+This is basically just a restatement of our definition. It’s saying for *anything* which has the property of “Being God,” it also satisfies our definition of “Being God.” We’ve also replaced $$\varphi$$ with $$\psi$$, just so it eventually lines up with our definition of a *perfect-generating* property — but we could’ve replaced it with anything.
 
 However, since this is a theorem that we can derive from just our *definition* of God and the rules of logic alone, we can apply rule 4 from our modal logic system, the necessitation rule. This must apply in any world (since we assume that it is necessarily true that all the laws of logic are true). Therefore, we can just write that the above statement is *necessary*.
 
@@ -261,13 +261,13 @@ Now we have that in *every possible world*, “Being God” implies that if a pr
 
 From this point on, it’s going to get a little rocky if you aren’t familiar with basic logic. Explaining the rules of basic logic would unfortunately take too long, and this post is long enough already, but feel free to skip to Theorem 3. I promise nothing here is a trick, or at all contentious.
 
-To reach the conclusion for the *definition* of a *perfect-generating* property, we can begin by assuming that the ψ we’re working with is perfect. Otherwise there’s nothing we need to show about it (since the first clause of the implication we’re trying to show would be false, so the implication would be vacuously true). So if we assume this, axiom 5 lets us say:
+To reach the conclusion for the *definition* of a *perfect-generating* property, we can begin by assuming that the $$\psi$$ we’re working with is perfect. Otherwise there’s nothing we need to show about it (since the first clause of the implication we’re trying to show would be false, so the implication would be vacuously true). So if we assume this, axiom 5 lets us say:
 
 $$
 P(\psi) \rightarrow \Box P(\psi)
 $$
 
-And therefore we can also assume that it is *necessary* that ψ is a perfect property. Then we can apply a theorem of S5’s modal logic (a basic corollary of proposition 3.17 [here](https://builds.openlogicproject.org/content/normal-modal-logic/normal-modal-logic.pdf), but don’t worry about it too much), to Lemma 1 and get:
+And therefore we can also assume that it is *necessary* that $$\psi$$ is a perfect property. Then we can apply a theorem of S5’s modal logic (a basic corollary of proposition 3.17 [here](https://builds.openlogicproject.org/content/normal-modal-logic/normal-modal-logic.pdf), but don’t worry about it too much), to Lemma 1 and get:
 
 $$
 \Box (G(y) \rightarrow \psi(y))
@@ -301,13 +301,13 @@ $$
 G(a)
 $$
 
-for some *a*. Then by axiom 6 — that *perfect-essential necessity* is itself a perfect property, and so it is a property that anything with the property of “Being God” must have, were such a thing to exist — and the definition of God, we have:
+for some $$a$$. Then by axiom 6 — that *perfect-essential necessity* is itself a perfect property, and so it is a property that anything with the property of “Being God” must have, were such a thing to exist — and the definition of God, we have:
 
 $$
 \text{(1)} \;\;G(a) \rightarrow E(a)
 $$
 
-Then, by restating theorem 2 for this generic *a* that we’ve chosen:
+Then, by restating theorem 2 for this generic $$a$$ that we’ve chosen:
 
 $$
 \text{(2)} \; \;G(a) \rightarrow G \; \text{ess} \; a
@@ -395,7 +395,7 @@ A note that this proof has actually been formalized (in Gödel’s original form
     \Diamond p \rightarrow \Box \Diamond p
     $$
 
-    We get this through a process called “taking the dual.” Begin by replacing p with ~p:
+    We get this through a process called “taking the dual.” Begin by replacing $$p$$ with $$\neg p$$:
 
     $$
     \Diamond \neg p \rightarrow \Box \Diamond \neg p
@@ -407,19 +407,19 @@ A note that this proof has actually been formalized (in Gödel’s original form
     \neg \Diamond \neg p \leftarrow \neg \Box \Diamond \neg p
     $$
 
-    Then we can use the fact that “it is not possible in any world for not p” is equivalent to “it is necessary that p,”
+    Then we can use the fact that “it is not possible in any world for not $$p$$” is equivalent to “it is necessary that $$p$$,”
 
     $$
     \Box p \leftarrow \neg \Box \Diamond \neg p
     $$
 
-    Then we use the fact that there is an equivalence between “it is not necessary that p” and “in some possible world not p” to get:
+    Then we use the fact that there is an equivalence between “it is not necessary that $$p$$” and “in some possible world not $$p$$” to get:
 
     $$
     \Box p \leftarrow \Diamond \neg \Diamond \neg p
     $$
 
-    Then finally, if it “is not possible that not p” then it must be “necessary that p,” and so we get:
+    Then finally, if it “is not possible that not $$p$$” then it must be “necessary that $$p$$,” and so we get:
 
     $$
     \Box p \leftarrow \Diamond \Box p
