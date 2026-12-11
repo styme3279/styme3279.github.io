@@ -4,7 +4,7 @@ title: Now
 permalink: /now/
 ---
 
-Currently I am living in London, working at the [LISA](https://www.safeai.org.uk) offices. I'm working for the [ARENA Programme](https://arena.education), teaching people deep learning skills for AI safety.
+Currently I am living in London. I recently started working at [Coefficient Giving](https://coefficientgiving.org), where I investigate grants aimed at reducing catastrophic risks from AI.
 
 ## Books
 
