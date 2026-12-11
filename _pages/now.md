@@ -6,17 +6,6 @@ permalink: /now/
 
 Currently I am living in London. I recently started working at [Coefficient Giving](https://coefficientgiving.org), where I investigate grants aimed at reducing catastrophic risks from AI.
 
-## Books
-
-Books I'm currently reading:
-
-- Fiction: N/A :(
-- Nonfiction: *The Logic of Scientific Discovery* - Karl Popper
-- Nonfiction: *William Pitt the Younger: A Biography* - William Hague
-- Nonfiction: *From Third World to First: The Singapore Story* - Lee Kuan Yew (I'm mostly reading excerpts)
-
-If you see me in person and have any questions about any of these books, I'd be happy to talk more about them.
-
 ## Music
 
 <iframe title="Spotify playlist: On Repeat" src="https://open.spotify.com/embed/playlist/37i9dQZF1EpnnRfJrF4Nnq?utm_source=generator" height="380" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
