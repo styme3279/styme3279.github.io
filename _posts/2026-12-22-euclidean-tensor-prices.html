@@ -7,6 +7,8 @@ date: 2026-12-22 09:00:00 +0000
 {% raw %}
 <p><em><a href="https://www.lesswrong.com/posts/iEkksmar6mtuQtdsR/jacob_hilton-s-shortform?commentId=iHPsbzNCwjLxqDFfh">AI2</a>: Lots was written by Claude. All was checked by me to make it (hopefully) bearable to read. Appendix is <a href="https://www.lesswrong.com/posts/iEkksmar6mtuQtdsR/jacob_hilton-s-shortform?commentId=iHPsbzNCwjLxqDFfh">AI3</a>.</em></p>
 
+<p><em>There is also a <a href="/pdf_files/Euclidean%20Tensor%20Prices.pdf">PDF version</a>, if you prefer.</em></p>
+
 <h2 id="sec-introduction">Introduction</h2>
 <p>In November, OpenAI released a paper called <a href="https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"><em>Euclidean geometry in the asymptotic spectrum of tensors</em></a>, together with four more papers which apply it, to the Sunflower Conjecture and to determine the matrix multiplication time-complexity exponent. It was also used to obtain a proof that <span class="math inline">\(\textsf{VP}\neq\textsf{VNP}\)</span>, which is the algebraic version of <span class="math inline">\(\mathsf P\neq\mathsf{NP}\)</span>. So it seems worth understanding what’s going on.</p>
 <p>The main theorem is about lower bounds on tensor rank. The rank of a tensor measures how hard it is to compute, and proving that something is hard is difficult, since you have to rule out every clever way that somebody might compute it. The theorem says that you can take the factors of a tensor product, place them as points anywhere you like in Euclidean space, and there will be a lower bound on these tensors’ ranks whose values can be determined by the distances between your points.</p>
