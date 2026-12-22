@@ -12,7 +12,7 @@ html {
 }
 
 body {
-  max-width: 50rem;
+  max-width: 40rem;
   margin: 0 auto;
   padding: 1.5rem 1rem 3rem;
   font: 18px/1.6 Georgia, "Times New Roman", serif;
@@ -113,6 +113,11 @@ a.footnote::after {
 
 
 /* Posts */
+
+// Posts get a wider column than the other pages.
+body.post {
+  max-width: 50rem;
+}
 
 // One entry in the list on the Posts page.
 .entry {
